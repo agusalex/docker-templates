@@ -19,7 +19,7 @@ If no CRON Env var is passed it will reboot upon first run and then quit</Overvi
   <Category>Network:Other Productivity: Tools:</Category>
   <WebUI>https://github.com/agusalex/modemReboot</WebUI>
   <TemplateURL/>
-  <Icon>https://icon-library.net/images/reboot-icon-button/reboot-icon-button-15.jpg</Icon>
+  <Icon>https://raw.githubusercontent.com/agusalex/docker-templates/master/images/modemreboot-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
